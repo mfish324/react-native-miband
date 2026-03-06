@@ -6,7 +6,7 @@
   "types": "src/index.ts",
   "repository": {
     "type": "git",
-    "url": "https://github.com/YOUR_USERNAME/react-native-miband"
+    "url": "https://github.com/mfish324/react-native-miband"
   },
   "keywords": [
     "react-native",
